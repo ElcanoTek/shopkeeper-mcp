@@ -1,0 +1,34 @@
+{
+  "name": "@elcanotek/shopkeeper-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency, zero-network MCP server that does the shop math: unit economics, ad break-evens, book cover sizes, UTM links and pre-launch checks.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "author": "Elcano",
+  "homepage": "https://concepcion.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ElcanoTek/shopkeeper-mcp.git"
+  },
+  "bugs": "https://github.com/ElcanoTek/shopkeeper-mcp/issues",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "unit-economics", "roas", "utm", "print-on-demand"],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "shopkeeper-mcp": "./bin/shopkeeper-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/tools.mjs",
+    "./server": "./src/server.mjs"
+  },
+  "files": ["bin", "src"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "node ./bin/shopkeeper-mcp.mjs"
+  }
+}

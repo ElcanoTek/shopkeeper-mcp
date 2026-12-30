@@ -20,7 +20,7 @@ Shopkeeper is part of [Concepción](https://concepcion.ai), a free guide to star
 
 You need [Node.js](https://nodejs.org) 20 or newer. Pick your app below.
 
-> **Before the first npm release**, or if you prefer to run from source: `git clone https://github.com/ElcanoTek/shopkeeper-mcp.git`, then in any example use the command `node` with one argument, the full path to `bin/shopkeeper-mcp.mjs`, in place of `npx -y @elcanotek/shopkeeper-mcp`.
+> **Before the first npm release**, or if you prefer to run from source: `git clone https://github.com/ElcanoTek/shopkeeper-mcp.git`, then in any example use the command `node` with one argument, the full path to `bin/shopkeeper-mcp.mjs`, in place of `npx -y github:ElcanoTek/shopkeeper-mcp`.
 
 `npx` uses the network to download the package. Once it is running, the server does not.
 
@@ -33,7 +33,7 @@ Open Settings → Developer → Edit Config, add this to `claude_desktop_config.
   "mcpServers": {
     "shopkeeper": {
       "command": "npx",
-      "args": ["-y", "@elcanotek/shopkeeper-mcp"]
+      "args": ["-y", "github:ElcanoTek/shopkeeper-mcp"]
     }
   }
 }
@@ -42,13 +42,13 @@ Open Settings → Developer → Edit Config, add this to `claude_desktop_config.
 ### Claude Code
 
 ```sh
-claude mcp add --scope user shopkeeper -- npx -y @elcanotek/shopkeeper-mcp
+claude mcp add --scope user shopkeeper -- npx -y github:ElcanoTek/shopkeeper-mcp
 ```
 
 ### Codex
 
 ```sh
-codex mcp add shopkeeper -- npx -y @elcanotek/shopkeeper-mcp
+codex mcp add shopkeeper -- npx -y github:ElcanoTek/shopkeeper-mcp
 ```
 
 Or add this to `~/.codex/config.toml`:
@@ -56,13 +56,13 @@ Or add this to `~/.codex/config.toml`:
 ```toml
 [mcp_servers.shopkeeper]
 command = "npx"
-args = ["-y", "@elcanotek/shopkeeper-mcp"]
+args = ["-y", "github:ElcanoTek/shopkeeper-mcp"]
 ```
 
 ### Antigravity
 
 ```sh
-agy mcp add shopkeeper -- npx -y @elcanotek/shopkeeper-mcp
+agy mcp add shopkeeper -- npx -y github:ElcanoTek/shopkeeper-mcp
 ```
 
 Or add this to `~/.gemini/config/mcp_config.json`:
@@ -72,7 +72,7 @@ Or add this to `~/.gemini/config/mcp_config.json`:
   "mcpServers": {
     "shopkeeper": {
       "command": "npx",
-      "args": ["-y", "@elcanotek/shopkeeper-mcp"]
+      "args": ["-y", "github:ElcanoTek/shopkeeper-mcp"]
     }
   }
 }
@@ -83,7 +83,7 @@ Or add this to `~/.gemini/config/mcp_config.json`:
 Add this line to `~/.config/crush/crushrc`:
 
 ```sh
-mcp add shopkeeper --type stdio --command npx --args -y @elcanotek/shopkeeper-mcp
+mcp add shopkeeper --type stdio --command npx --args -y github:ElcanoTek/shopkeeper-mcp
 ```
 
 Or, if you use the older `crush.json`:
@@ -94,7 +94,7 @@ Or, if you use the older `crush.json`:
     "shopkeeper": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@elcanotek/shopkeeper-mcp"]
+      "args": ["-y", "github:ElcanoTek/shopkeeper-mcp"]
     }
   }
 }
@@ -108,13 +108,13 @@ Add this to `~/.hermes/config.yaml`, then run `/reload-mcp` in a chat:
 mcp_servers:
   shopkeeper:
     command: "npx"
-    args: ["-y", "@elcanotek/shopkeeper-mcp"]
+    args: ["-y", "github:ElcanoTek/shopkeeper-mcp"]
 ```
 
 ### OpenClaw
 
 ```sh
-openclaw mcp add shopkeeper --command npx --arg -y --arg @elcanotek/shopkeeper-mcp
+openclaw mcp add shopkeeper --command npx --arg -y --arg github:ElcanoTek/shopkeeper-mcp
 ```
 
 ## Where the numbers come from
